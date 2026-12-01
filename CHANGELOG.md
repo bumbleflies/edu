@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.22.15](https://github.com/bumbleflies/edu/compare/edu-v0.22.14...edu-v0.22.15) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update astro monorepo ([#163](https://github.com/bumbleflies/edu/issues/163)) ([72b60db](https://github.com/bumbleflies/edu/commit/72b60db68983d1b6163e6819d9c737030fc14800))
+
 ## [0.22.14](https://github.com/bumbleflies/edu/compare/edu-v0.22.13...edu-v0.22.14) (2026-11-26)
 
 
