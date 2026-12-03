@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.22.17](https://github.com/bumbleflies/edu/compare/edu-v0.22.16...edu-v0.22.17) (2026-12-03)
+
+
+### Bug Fixes
+
+* **ci:** publish semver image tags instead of only sha tags ([8de4980](https://github.com/bumbleflies/edu/commit/8de49809c75694030409e45af2f9ea664311ed16))
+* **ci:** publish semver image tags instead of only sha tags ([fe25dbb](https://github.com/bumbleflies/edu/commit/fe25dbb1c442983fdc8ee531ee4c72882736f63d))
+* **ci:** publish semver image tags instead of only sha tags ([#168](https://github.com/bumbleflies/edu/issues/168)) ([8de4980](https://github.com/bumbleflies/edu/commit/8de49809c75694030409e45af2f9ea664311ed16))
+
 ## [0.22.16](https://github.com/bumbleflies/edu/compare/edu-v0.22.15...edu-v0.22.16) (2026-12-03)
 
 
