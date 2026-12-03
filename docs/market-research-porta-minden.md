@@ -95,7 +95,7 @@ let the camp booking lock you into a worse room for the term.
 | Venue | Address | Contact | Good for | Catch |
 |---|---|---|---|---|
 | **Bürgerhaus Porta Westfalica** | Am Park 1, 32457 Porta Westfalica | **0571 39843737** · info@buergerhaus-porta.de | Camp. Their own page accepts *"Kinder- und Jugendaktivitäten"* as a use | Shares the house with a VHS/kino programme — check 28–30 Dec |
-| **St. Marien Minden** (ev.) | Gemeindebüro, Stiftstr. 2b, 32427 Minden | **0571 8290816** · marien.buero@wir-in-marien.de | Camp, cheap. Tue closed; Mo/Do/Fr 10–12, Mi 14–16 | Hall size unconfirmed |
+| **St. Marien Minden** (ev.) | Gemeindebüro, Stiftstr. 2b, 32427 Minden | **0571 8290816** · marien.buero@wir-in-marien.de | Camp, cheapest — **quoted 2026-11-27:** small hall €130, large hall €250, both incl. heating, heated over the holidays, tables + chairs, €100 deposit | Tenant carries full liability; small hall has only 2 sockets. Tue closed; office Mo/Do/Fr 10–12, Mi 14–16 |
 | **BÜZ Kulturzentrum** | Seidenbeutel 1, 32423 Minden | **0571 23939** · mail@buezminden.de | Term courses only. Rents for *"Seminare, Kurse"* | Office only Di+Fr 9–13, Mi 11:30–15. **Closed between Christmas and New Year** (declined the camp, 2026-11-05) |
 | **TuS Holzhausen/Porta Sportheim** | Vlothoer Str. 165, 32457 Porta Westfalica | Club contact via `tus-holzhausenporta.de` | Camp, cheapest tier | No published rental contact; bar room, needs a site visit |
 | **Haus der Bildung** | Königswall 14, 32423 Minden | Stadt Minden **0571 89-0** · info@minden.de · online reservation form | **Term courses.** 50–76 m², €17–22/h, height-adjustable, touch monitors | Holiday clause; *meeting* rooms out for 2026/27 (classrooms fine) |
@@ -151,7 +151,10 @@ Weser bank), Juxbude, plus Jugendhaus Dornbusch (CVJM, Hahler Str. 239).
 **3. Church halls (Gemeindehäuser)** — typically €10–20/h region-wide, often
 waived or reduced for youth education. Named starting points:
 - **St. Marien Minden** — rents the large hall + side rooms for talks and
-  seminars outside the regular programme.
+  seminars outside the regular programme. Quoted 2026-11-27: small hall €130,
+  large hall €250, each incl. a heating flat rate, plus €100 refundable
+  deposit; the tenant carries full liability. Viewing with Küsterin Frau Vogel,
+  Mo/Mi/Do/Fr 08:00–12:00.
 - **St. Martini Minden** — Gemeindezentrum am Unterdamm.
 - Any Kirchengemeinde in Porta Westfalica's districts (Hausberge, Holzhausen,
   Eisbergen, Kleinenbremen, Veltheim, Nammen, Lerbeck …).
