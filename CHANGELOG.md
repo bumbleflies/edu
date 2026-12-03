@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.22.16](https://github.com/bumbleflies/edu/compare/edu-v0.22.15...edu-v0.22.16) (2026-12-03)
+
+
+### Bug Fixes
+
+* **favicon:** add a multi-size ICO for the default path ([c86ab52](https://github.com/bumbleflies/edu/commit/c86ab52251d91dabfb6f44d8a12f8b4cc0adb0cc))
+* **favicon:** add a multi-size ICO for the default path ([9922d6f](https://github.com/bumbleflies/edu/commit/9922d6f74548367fb10a9ed4ac718f7b6756e52d))
+* **favicon:** add a multi-size ICO for the default path ([#166](https://github.com/bumbleflies/edu/issues/166)) ([c86ab52](https://github.com/bumbleflies/edu/commit/c86ab52251d91dabfb6f44d8a12f8b4cc0adb0cc))
+
 ## [0.22.15](https://github.com/bumbleflies/edu/compare/edu-v0.22.14...edu-v0.22.15) (2026-12-01)
 
 
