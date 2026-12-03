@@ -26,15 +26,27 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4
 
+      # release-please tags are `edu-v1.2.3`; docker/metadata-action's semver
+      # type only accepts a bare version, so strip the tag prefix first.
+      - name: Normalize release version
+        id: version
+        env:
+          RELEASE_TAG: ${{ inputs.version }}
+        run: echo "value=${RELEASE_TAG#edu-v}" >> "$GITHUB_OUTPUT"
+
       - name: Extract metadata
         id: meta
         uses: docker/metadata-action@v6
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          # `latest` is tagged explicitly below; without this the semver type
+          # also appends its own latest, producing a duplicate tag.
+          flavor: |
+            latest=false
           tags: |
             type=raw,value=latest
-            type=semver,pattern={{version}},value=${{ inputs.version }},enable=${{ inputs.version != '' }}
-            type=semver,pattern={{major}}.{{minor}},value=${{ inputs.version }},enable=${{ inputs.version != '' }}
+            type=semver,pattern={{version}},value=${{ steps.version.outputs.value }},enable=${{ steps.version.outputs.value != '' }}
+            type=semver,pattern={{major}}.{{minor}},value=${{ steps.version.outputs.value }},enable=${{ steps.version.outputs.value != '' }}
             type=sha,prefix=edu-,enable=${{ github.event_name != 'pull_request' }}
 
       - name: Build Docker image to tar
