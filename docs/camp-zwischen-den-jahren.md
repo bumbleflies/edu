@@ -11,6 +11,12 @@ is.
 > overnight storage, and tests demand before committing to a multi-day format.
 > The day itself is fixed by whichever venue says yes first.
 
+> **Status 2026-12-03 — this window is off.** The organisation did not fit into
+> the remaining four weeks, so the camp is deferred, not cancelled: both venue
+> answers are in, and the one venue that said yes has known terms (see
+> [St. Marien offer](#venue-offer-st-marien-minden-2026-11-27)). Re-running the
+> day in the next holiday window is a phone call, not a venue search.
+
 ## Progress tracker
 
 Status: ⬜ open · 🟡 in progress · ✅ done · ❌ dropped. Update the row, the
@@ -20,10 +26,11 @@ still keeps the camp on schedule.
 | # | Item | Owner | Due | Status | Note |
 |---|---|---|---|---|---|
 | 1 | Room: Bürgerhaus Porta (0571 39843737) | Christian | 2026-11-02 | 🟡 | Email sent 2026-11-01; follow up by phone Mon 2 Nov |
-| 2 | Room: St. Marien Minden (0571 8290816, Mo 10–12) | Christian | 2026-11-02 | 🟡 | Email sent 2026-11-01; follow up by phone Mon 2 Nov 10–12 |
+| 2 | Room: St. Marien Minden (0571 8290816, Mo 10–12) | Christian | 2026-11-02 | 🟡 | **Offered 2026-11-27**, both halls, all five questions answered — see the offer section below. Not signed: we deferred the window on 2026-12-03 |
 | 3 | Room: BÜZ Kulturzentrum (0571 23939, Tue 9–13) | Christian | 2026-11-03 | ❌ | **Declined 2026-11-05** (Petra Süzer, Geschäftsführung): the house is closed between Christmas and New Year. Not a price or fit problem — do not re-ask for this window |
 | 4 | Room: fallback, sports-club room or Diakonie e-werk Raum Hille (€249 per half day) | Christian | 2026-11-10 | ⬜ | Only if 1–3 fail |
-| 5 | Room confirmed **in writing**, all five venue questions answered | Christian | 2026-11-13 | ⬜ | Releases the camp date |
+| 5 | Room confirmed **in writing**, all five venue questions answered | Christian | 2026-11-13 | ⬜ | Blocked by the deferred window. Answer set for St. Marien is complete; only the Nutzungsvertrag and the date are missing |
+| 5a | Veranstalterhaftpflicht for the day | Christian | before signing | ⬜ | St. Marien puts full liability on the tenant — confirm our policy covers a supervised children's activity off our own premises |
 | 6 | Erweitertes Führungszeugnis, Christian | Christian | apply by 2026-11-06 | 🟡 | Online application OLAF-0004419845 filled in, **payment stuck** (portal: payment already started). Retry after the session expires; letter in Drive Jobs/edu |
 | 7 | Erweitertes Führungszeugnis, second adult | — | — | ❌ | Removed for now (2026-11-01); reopen when a second adult is named |
 | 8 | Erste-Hilfe-Kurs valid on the day, Christian | Christian | book by 2026-11-15 | ⬜ | 2–4 weeks to get a place |
@@ -31,7 +38,7 @@ still keeps the camp on schedule.
 | 10 | pretix: re-sync event (`setup-pretix.mjs`), replace `location: "TBA"` | — | after #9 | ⬜ | |
 | 11 | pretix: enable a payment provider (manual, no API) | Christian | after #10 | ⬜ | Event cannot take money until done |
 | 12 | BuT question live, Kostenbescheinigung template ready | — | after #10 | ⬜ | See [`bildung-und-teilhabe.md`](./bildung-und-teilhabe.md) |
-| 12a | Website announcement `/robotik-tag` + `/en/robotics-day`, homepage teaser | Christian | 2026-11-06 | ✅ | Live since 2026-11-01 (PR #129, edu 0.22.0); linked from the three venue email drafts |
+| 12a | Website announcement `/robotik-tag` + `/en/robotics-day`, homepage teaser | Christian | 2026-11-06 | ✅ | Live since 2026-11-01 (PR #129, edu 0.22.0); linked from the three venue email drafts. **Stale since 2026-12-03:** the page still advertises 28–30 Dec and a "Raum gesucht" section — needs a "new date in planning" state or a takedown |
 | 13 | Announce: flyer, social posts, Ferienpass/zdi contacts | — | 2026-11-30 | ⬜ | Four weeks of selling before Christmas |
 | 14 | Run the day + film the showcase | both | the day | ⬜ | |
 | 15 | Debrief: attendance, January conversions, repeat as 3 days? | Christian | 2027-01-08 | ⬜ | |
@@ -42,7 +49,7 @@ still keeps the camp on schedule.
 |---|---|
 | Name (de) | Robotik-Tag zwischen den Jahren |
 | Name (en) | Between the Years — Robotics Day |
-| Date | **one of Mon 28 / Tue 29 / Wed 30 December 2026**, set by the venue |
+| Date | ~~one of Mon 28 / Tue 29 / Wed 30 December 2026~~ — **window dropped 2026-12-03**; the next holiday window sets the date |
 | Time | 10:00 – 14:00 (4 contact hours) |
 | Ages | 8 – 12 |
 | Places | **12** |
@@ -72,7 +79,7 @@ already met us, seen the robots, and watched their child present something.
 | | |
 |---|---|
 | Revenue (12 × €39) | €468 |
-| Room (one morning) | €60 – 150 (€249 for the e-werk fallback) |
+| Room (one morning) | €130 St. Marien small hall, incl. heating (€250 large hall) + €100 refundable deposit; €249 for the e-werk fallback |
 | Materials, printing | ~€30 |
 | **Contribution before staff** | **~€290 – 380** (~€190 with the fallback room) |
 
@@ -102,6 +109,30 @@ Ask all five on the phone, then confirm by email:
    us on their premises?
 5. **Who holds the key**, and can parents come into the room at 13:30 for the
    showcase?
+
+### Venue offer: St. Marien Minden (2026-11-27)
+
+Answer from the Gemeindebüro (i.A. Friederike Kirchhoff; request went to
+`marien.buero@…`, phone 0571 8290816). It is a priced offer that answered all
+five questions in substance, in one mail — by far the best venue response we
+have.
+
+| | |
+|---|---|
+| Days | any of 28 / 29 / 30 Dec 2026, building definitely heated |
+| Small hall | **€130**, incl. heating flat rate — sufficient for 12 children + 2 adults |
+| Large hall | **€250**, incl. heating flat rate — 4 sockets |
+| Deposit | **€100**, refunded on proper handover |
+| Sockets | 2 in the small hall, 4 in the large one; power strips explicitly allowed |
+| Furniture | tables and chairs for 12 + 2, and room for the parents' showcase |
+| Liability | **the tenant carries full liability**; a Nutzungsvertrag is signed before use |
+| Viewing | with Küsterin **Frau Vogel**, Mon/Wed/Thu/Fri 08:00–12:00 (0571 8290816) |
+
+Consequences for the runbook: the small hall fits the group but gives us two
+sockets, so two or three power strips go in the kit and we check which circuit
+they land on — the mBot2 charge over USB, so current is not the problem, cable
+across a walking path is. "Tenant carries full liability" puts first aid,
+supervision ratios and the Veranstalterhaftpflicht squarely on us.
 
 ## The showcase
 
@@ -139,3 +170,18 @@ and it is the moment the January booking conversation happens.
   courses during school time. With BÜZ out, the camp rests on Bürgerhaus Porta
   (#1), St. Marien (#2) and the fallback tier (#4); both of the first two are
   past their follow-up date and need a call now.
+- **2026-11-27** — **St. Marien said yes.** The Gemeindebüro (delayed by
+  holidays) offered both halls on any of the three days, heated: small hall
+  €130, large hall €250, each incl. heating flat rate, plus a €100 deposit. 2
+  sockets in the small hall, 4 in the large one, power strips allowed; tables
+  and chairs for 12 + 2 and space for the showcase; tenant carries full
+  liability under a Nutzungsvertrag. Viewing with Küsterin Frau Vogel,
+  Mon/Wed/Thu/Fri 08:00–12:00. Full terms in the offer section above (#2).
+- **2026-12-03** — **The 28–30 Dec 2026 window is dropped.** Four weeks to
+  venue contract, insurance, certificate, first-aid course, booking setup and
+  four weeks of selling was not realistic, so we told St. Marien we cannot run
+  the window and will come back with a new date. Nothing is cancelled: the
+  format, the data and the venue terms all stand, and St. Marien is the
+  first call for Easter or Christmas 2027. Before re-booking: #5a
+  (Veranstalterhaftpflicht) and #6/#8 (certificate, first-aid) should be done,
+  so the venue date is the last thing fixed, not the first.
