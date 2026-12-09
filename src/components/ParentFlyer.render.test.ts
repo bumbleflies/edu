@@ -17,9 +17,11 @@ const EMAIL = 'info@bumbleflies.de';
 const text = (html: string) =>
   html
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&amp;/g, '&')
     .replace(/&#39;|&apos;/g, "'")
     .replace(/&quot;/g, '"')
+    // Decode the ampersand last: it is the escape character itself, so
+    // decoding it first would turn `&amp;quot;` into `"` (double-unescaping).
+    .replace(/&amp;/g, '&')
     .replace(/\s+/g, ' ')
     .trim();
 
