@@ -16,6 +16,9 @@ on:
       - ".github/workflows/master.yml"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   pr-tests:
     uses: ./.github/workflows/pr-tests.yml
