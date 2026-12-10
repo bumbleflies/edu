@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.22.18](https://github.com/bumbleflies/edu/compare/edu-v0.22.17...edu-v0.22.18) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** limit workflow token permissions to contents: read ([0bf1523](https://github.com/bumbleflies/edu/commit/0bf152376e330102e674351338aba74249201eb1))
+* **security:** resolve open CodeQL/Dependabot alerts ([5cb398f](https://github.com/bumbleflies/edu/commit/5cb398fe64f1f674d319c6b412704259bb97741f))
+* **test:** unescape HTML ampersand last to avoid double-unescaping ([ece5106](https://github.com/bumbleflies/edu/commit/ece5106e4af895b4d6ad9283df79358acc32a16a))
+
 ## [0.22.17](https://github.com/bumbleflies/edu/compare/edu-v0.22.16...edu-v0.22.17) (2026-12-03)
 
 
