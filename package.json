@@ -1,6 +1,6 @@
 {
   "name": "edu",
-  "version": "0.22.24",
+  "version": "0.22.25",
   "type": "module",
   "scripts": {
     "dev": "astro dev",
