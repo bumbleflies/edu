@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.22.26](https://github.com/bumbleflies/edu/compare/edu-v0.22.25...edu-v0.22.26) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency astro to v7.5.7 ([#187](https://github.com/bumbleflies/edu/issues/187)) ([9be1ee9](https://github.com/bumbleflies/edu/commit/9be1ee924d08c9ea9dcc926de2267ae560cb0590))
+
 ## [0.22.25](https://github.com/bumbleflies/edu/compare/edu-v0.22.24...edu-v0.22.25) (2026-12-31)
 
 
